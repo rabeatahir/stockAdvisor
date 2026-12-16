@@ -1,0 +1,14 @@
+{
+  "goal": "short",
+  "budgetUsd": 100,
+  "maxPerStockUsd": 50,
+  "maxPositions": 4,
+  "holdDays": 14,
+  "stopLossPct": 7,
+  "takeProfitPct": 12,
+  "minScore": 60,
+  "shariahOnly": true,
+  "feePerTradeUsd": 0,
+  "claudeWebSearch": false,
+  "dailyTokenLimit": 100000
+}
