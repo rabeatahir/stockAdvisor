@@ -1,0 +1,116 @@
+[
+  {
+    "symbol": "AAPL",
+    "name": "Apple",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "MSFT",
+    "name": "Microsoft",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "GOOGL",
+    "name": "Alphabet (Google)",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "AMZN",
+    "name": "Amazon",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "NVDA",
+    "name": "Nvidia",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "META",
+    "name": "Meta",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "TSLA",
+    "name": "Tesla",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "JNJ",
+    "name": "Johnson & Johnson",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "PG",
+    "name": "Procter & Gamble",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "KO",
+    "name": "Coca-Cola",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "PEP",
+    "name": "PepsiCo",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "COST",
+    "name": "Costco",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "V",
+    "name": "Visa",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "MA",
+    "name": "Mastercard",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "SPY",
+    "name": "S&P 500 ETF",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "QQQ",
+    "name": "Nasdaq-100 ETF",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "VOO",
+    "name": "Vanguard S&P 500 ETF",
+    "verified": false,
+    "shariah": false
+  },
+  {
+    "symbol": "SPUS",
+    "name": "SP Funds S&P 500 Sharia ETF",
+    "verified": true,
+    "shariah": true
+  },
+  {
+    "symbol": "HLAL",
+    "name": "Wahed FTSE USA Shariah ETF",
+    "verified": true,
+    "shariah": true
+  }
+]
