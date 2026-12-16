@@ -1,0 +1,17 @@
+{
+  "name": "stock-agent",
+  "version": "1.0.0",
+  "description": "Learning project: paper-trading stock agent with real prices, limited to stocks confirmed on nsave",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "mock": "node -e \"process.env.MOCK_MARKET='1'; import('./server.js')\""
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "latest"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
